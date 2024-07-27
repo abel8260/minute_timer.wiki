@@ -7,3 +7,5 @@
 6. Execute the index.html on your server local.
 OR:
 6. Hosts on a front host. (Rememeber to put your ads)
+
+**Prerequisites:** front server(local and host)
