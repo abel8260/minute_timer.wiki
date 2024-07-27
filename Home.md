@@ -1,3 +1,3 @@
 Welcome to the minute_timer wiki!<br/>
 <br/>
-Introducing WikiTimer, the ultimate countdown tool for time management. Whether you're timing a presentation, cooking, or just need a minute to focus, WikiTimer has you covered. With a sleek interface and easy-to-use features, it's perfect for any task. Simply set it to 60 seconds and let it keep you on track. Ideal for productivity, efficiency, and staying organized. Upgrade your time management skills with WikiTimer - your minute, your way.
+Introducing minute_timer, the ultimate countdown tool for time management. Whether you're timing a presentation, cooking, or just need a minute to focus, WikiTimer has you covered. With a sleek interface and easy-to-use features, it's perfect for any task. Simply set it to 60 seconds and let it keep you on track. Ideal for productivity, efficiency, and staying organized. Upgrade your time management skills with WikiTimer - your minute, your way.
