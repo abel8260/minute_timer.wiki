@@ -98,7 +98,7 @@
 **Document Type Declaration:** It tells the browser that the document is written in HTML5, the latest version of HTML.<br/>
 **Standards Mode:** It ensures that the document is rendered using the web standards for HTML and CSS. This prevents the browser from reverting to "quirks mode," which attempts to render the page in a way that is compatible with older browsers but can lead to inconsistent behavior.
 
-Here’s a brief explanation of `<title>Countdown Timer</title>`:
-**`<title>`**: This is the opening tag for the title element.
-**`Countdown Timer`:** This is the text that will appear in the browser's title bar or tab.
-**`</title>`:** This is the closing tag for the title element.
+Here’s a brief explanation of `<title>Countdown Timer</title>`:<br/>
+**`<title>`**: This is the opening tag for the title element.<br/>
+**`Countdown Timer`:** This is the text that will appear in the browser's title bar or tab.<br/>
+**`</title>`:** This is the closing tag for the title element.<br/>
