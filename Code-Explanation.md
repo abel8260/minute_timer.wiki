@@ -115,3 +115,15 @@ Here's a brief explanation of `<meta name="description" content="clock for time,
 **`<meta>`**: This is the HTML tag used to define metadata about the HTML document.
 **`name="description"`**: This attribute specifies the type of metadata. In this case, it indicates that the metadata is a description of the page.
 **`content`**="clock for time, Timer. Basic timer.": This attribute provides the actual content of the metadata. Here, it gives a brief description of the web page, which is "clock for time, Timer. Basic timer."
+
+Here's a brief explanation of **`<meta charset="UTF-8">`**:
+Here's what each part of the tag means:
+
+**`<meta>`**: This is the HTML tag used to provide metadata about the HTML document.
+**`charset="UTF-8"`**: The charset attribute specifies the character encoding. UTF-8 is a common encoding that includes almost all characters and symbols from all human languages.
+
+Why use UTF-8?
+
+**`Universal Compatibility`**: UTF-8 is capable of encoding all possible characters in Unicode, which includes characters from nearly every written language. This makes it highly versatile and widely used.
+**`Efficient Storage`**: For English text and other Western languages, UTF-8 is very efficient, as it uses only one byte per character. It can use more bytes for more complex characters, which allows for the efficient storage of a vast range of characters.
+**`Standardization`**: UTF-8 is the dominant character encoding for the web, recommended by the World Wide Web Consortium (W3C) and the Internet Engineering Task Force (IETF).
