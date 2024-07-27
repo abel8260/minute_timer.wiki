@@ -4,3 +4,6 @@
 3. Goto Code tab. 
 4. Goto _Code_ button. 
 5. Goto element _Download ZIP_.
+6. Execute the index.html on your server local.
+OR:
+6. Hosts on a front host. (Rememeber to put your ads)
