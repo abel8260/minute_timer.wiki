@@ -1,1 +1,1 @@
-**Instalation Instructions:** goto abel8260 profiles. Goto minute_timer repository. Goto Code tab.
+**Instalation Instructions:** goto abel8260 profiles. Goto minute_timer repository. Goto Code tab. Goto _Code_ button.
