@@ -1,5 +1,5 @@
 ---<br/>
-**HTML:** Here’s a brief explanation of `<!DOCTYPE html>`:
+**HTML:** Here’s a brief explanation of `<!DOCTYPE html>`:<br/>
 ---<br/>
 
 **Document Type Declaration:** It tells the browser that the document is written in HTML5, the latest version of HTML.<br/>
