@@ -1,0 +1,1 @@
+**Running the Timer:** its auto. Him autoload with it self. Need just reload when countdown over.
