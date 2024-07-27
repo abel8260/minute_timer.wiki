@@ -117,7 +117,7 @@ Here's a brief explanation of `<meta name="description" content="clock for time,
 **`content`**="clock for time, Timer. Basic timer.": This attribute provides the actual content of the metadata. Here, it gives a brief description of the web page, which is "clock for time, Timer. Basic timer."
 
 Here's a brief explanation of **`<meta charset="UTF-8">`**:<br/>
-Here's what each part of the tag means:
+Here's what each part of the tag means:<br/>
 
 **`<meta>`**: This is the HTML tag used to provide metadata about the HTML document.<br/>
 **`charset="UTF-8"`**: The charset attribute specifies the character encoding. UTF-8 is a common encoding that includes almost all characters and symbols from all human languages.<br/>
@@ -127,3 +127,26 @@ Why use UTF-8?<br/>
 **`Universal Compatibility`**: UTF-8 is capable of encoding all possible characters in Unicode, which includes characters from nearly every written language. This makes it highly versatile and widely used.<br/>
 **`Efficient Storage`**: For English text and other Western languages, UTF-8 is very efficient, as it uses only one byte per character. It can use more bytes for more complex characters, which allows for the efficient storage of a vast range of characters.<br/>
 **`Standardization`**: UTF-8 is the dominant character encoding for the web, recommended by the World Wide Web Consortium (W3C) and the Internet Engineering Task Force (IETF).<br/>
+
+Here's a brief explanation of **`<meta name="viewport" content="width=device-width, initial-scale=1.0">`**:<br/>
+
+Here's a breakdown of what each part of the tag means:<br/>
+
+**`<meta>`**: This is the HTML tag used to define metadata about the HTML document.<br/>
+**`name="viewport"`**: This specifies that the metadata is related to the viewport, which is the user's visible area of a web page.<br/>
+**`content`**="width=device-width, initial-scale=1.0": This sets the properties for the viewport.<br/>
+Properties Explained:<br/>
+
+**`width=device-width`**:<br/>
+
+This sets the width of the viewport to be equal to the width of the device's screen.<br/>
+It ensures that the web page uses the full width of the device, rather than a scaled-down version.<br/>
+
+**`initial-scale=1.0`**:<br/>
+
+This sets the initial zoom level when the page is first loaded.<br/>
+1.0 means no scaling (i.e., the page is shown at its normal size).<br/>
+Why Use This Tag?
+Responsive Design: It helps in creating web pages that look good and are usable on all devices, from desktops to smartphones.
+Improved Usability: Ensures that users do not have to zoom in or out to read the content on their devices.
+Better Layout Control: Allows developers to design layouts that adjust dynamically to different screen sizes.
