@@ -146,7 +146,9 @@ It ensures that the web page uses the full width of the device, rather than a sc
 
 This sets the initial zoom level when the page is first loaded.<br/>
 1.0 means no scaling (i.e., the page is shown at its normal size).<br/>
-Why Use This Tag?
+
+**Why Use This Tag?**<br/>
+
 Responsive Design: It helps in creating web pages that look good and are usable on all devices, from desktops to smartphones.
 Improved Usability: Ensures that users do not have to zoom in or out to read the content on their devices.
 Better Layout Control: Allows developers to design layouts that adjust dynamically to different screen sizes.
