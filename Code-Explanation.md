@@ -102,3 +102,6 @@ Here’s a brief explanation of `<title>Countdown Timer</title>`:<br/>
 **`<title>`**: This is the opening tag for the title element.<br/>
 **`Countdown Timer`:** This is the text that will appear in the browser's title bar or tab.<br/>
 **`</title>`:** This is the closing tag for the title element.<br/>
+
+Here's a brief explanation of `<!-- SEO tags for description, keywords, and author -->`:
+The line **`<!-- SEO tags for description, keywords, and author -->`** is an HTML comment. Comments in HTML are used to leave notes or explanations within the code that will not be displayed on the web page. They are ignored by browsers
