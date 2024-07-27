@@ -152,3 +152,14 @@ This sets the initial zoom level when the page is first loaded.<br/>
 Responsive Design: It helps in creating web pages that look good and are usable on all devices, from desktops to smartphones.
 Improved Usability: Ensures that users do not have to zoom in or out to read the content on their devices.
 Better Layout Control: Allows developers to design layouts that adjust dynamically to different screen sizes.
+
+Here's a brief explanation of **`<head>`**?
+
+The **`<head>`** element in HTML is a section of the document that contains metadata and other information necessary for the proper functioning and rendering of the web page. This information is not directly displayed on the page but is used by browsers and search engines to understand and manage the content.
+
+Key Points:<br/>
+**Metadata:** Contains meta-information like the document’s character encoding, author, description, and keywords.<br/>
+**Title:** Specifies the title of the web page, which appears in the browser's title bar or tab.<br/>
+**Links:** Includes links to external resources such as stylesheets and scripts.<br/>
+**Scripts and Styles:** Can contain inline scripts and styles that apply to the document.<br/>
+**Base URL:** Defines a base URL for relative URLs within the document.<br/>
