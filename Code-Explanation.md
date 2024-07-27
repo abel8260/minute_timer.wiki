@@ -104,4 +104,8 @@ Here’s a brief explanation of `<title>Countdown Timer</title>`:<br/>
 **`</title>`:** This is the closing tag for the title element.<br/>
 
 Here's a brief explanation of `<!-- SEO tags for description, keywords, and author -->`:<br/>
-The line **`<!-- SEO tags for description, keywords, and author -->`** is an HTML comment. Comments in HTML are used to leave notes or explanations within the code that will not be displayed on the web page. They are ignored by browsers
+The line **`<!-- SEO tags for description, keywords, and author -->`** is an HTML comment. Comments in HTML are used to leave notes or explanations within the code that will not be displayed on the web page. 
+
+**`<meta>`**: This is the HTML tag used to define metadata about the HTML document.
+**`name="description"`**: This attribute specifies the type of metadata. In this case, it indicates that the metadata is a description of the page.
+**`content`**="clock for time, Timer. Basic timer.": This attribute provides the actual content of the metadata. Here, it gives a brief description of the web page, which is "clock for time, Timer. Basic timer."
