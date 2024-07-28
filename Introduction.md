@@ -1,4 +1,4 @@
-**Project Overview:** portfolio context basic. Actually maintenance(30%)
+**Project Overview:** portfolio context basic. Actually maintenance(60%)
 
 * Main features: SEO, Front, ads.
 * Screenshots: 
