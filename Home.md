@@ -24,3 +24,4 @@ Link: https://github.com/abel8260/minute_timer/wiki/Usage
 HTML Structure: Breakdown of the HTML file, explaining the purpose of each section.<br/>
 CSS Styling: Detailed explanation of the CSS used for styling the timer.<br/>
 JavaScript Functionality: In-depth look at the JavaScript code, describing how the countdown logic works.<br/>
+Link: https://github.com/abel8260/minute_timer/wiki/Code-Explanation
