@@ -29,3 +29,4 @@ Link: https://github.com/abel8260/minute_timer/wiki/Code-Explanation
 5. **Contribution Guidelines**<br/>
 How to Contribute: Guidelines for contributing to the project, including code style, commit messages, and pull request procedures.<br/>
 Issue Reporting: Instructions on how to report bugs or suggest features.<br/>
+Link: https://github.com/abel8260/minute_timer/wiki/Contribution-Guidelines
