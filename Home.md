@@ -18,5 +18,7 @@ Link: https://github.com/abel8260/minute_timer/wiki/Getting-Started <br/>
 3. **Usage**<br/>
 Running the Timer: Instructions on how to start the countdown timer.<br/>
 Customization: Guide on how to customize the timer (e.g., changing the initial time, modifying styles).<br/>
+Link: https://github.com/abel8260/minute_timer/wiki/Usage
+
 4. **Code Explanation**<br/>
 HTML Structure: Breakdown of the HTML file, explaining the purpose of each section.<br/>
