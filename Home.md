@@ -8,11 +8,13 @@ When creating a GitHub repository for this countdown timer project, a well-organ
 1. **Introduction**<br/>
 Project Overview: A brief introduction to the countdown timer project, its purpose, and main features.
 Screenshots: Visual representations of the timer in action.<br/>
-URL: https://github.com/abel8260/minute_timer/wiki/Introduction <br/>
+Link: https://github.com/abel8260/minute_timer/wiki/Introduction <br/>
 
 2. **Getting Started**<br/>
 Installation Instructions: Step-by-step guide on how to clone the repository and set up the project locally.<br/>
 Prerequisites: Information about any dependencies or tools required before running the project.<br/>
+Link: https://github.com/abel8260/minute_timer/wiki/Getting-Started <br/>
+
 3. **Usage**<br/>
 Running the Timer: Instructions on how to start the countdown timer.<br/>
 Customization: Guide on how to customize the timer (e.g., changing the initial time, modifying styles).<br/>
