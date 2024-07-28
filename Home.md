@@ -4,9 +4,12 @@ Introducing minute_timer, the ultimate countdown tool for time management. Wheth
 <br/>
 When creating a GitHub repository for this countdown timer project, a well-organized wiki can significantly enhance the user experience by providing clear and comprehensive documentation. Here are some good wiki features to include:<br/>
 <br/>
+
 1. **Introduction**<br/>
 Project Overview: A brief introduction to the countdown timer project, its purpose, and main features.
 Screenshots: Visual representations of the timer in action.<br/>
+URL: https://github.com/abel8260/minute_timer/wiki/Introduction <br/>
+
 2. **Getting Started**<br/>
 Installation Instructions: Step-by-step guide on how to clone the repository and set up the project locally.<br/>
 Prerequisites: Information about any dependencies or tools required before running the project.<br/>
