@@ -25,3 +25,7 @@ HTML Structure: Breakdown of the HTML file, explaining the purpose of each secti
 CSS Styling: Detailed explanation of the CSS used for styling the timer.<br/>
 JavaScript Functionality: In-depth look at the JavaScript code, describing how the countdown logic works.<br/>
 Link: https://github.com/abel8260/minute_timer/wiki/Code-Explanation
+
+5. **Contribution Guidelines**<br/>
+How to Contribute: Guidelines for contributing to the project, including code style, commit messages, and pull request procedures.<br/>
+Issue Reporting: Instructions on how to report bugs or suggest features.<br/>
