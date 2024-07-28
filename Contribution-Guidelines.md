@@ -6,7 +6,9 @@ a) How to contribute:<br/>
 > 4. **Testing Proficiency:** Ensure contributors can write thorough unit tests and understand continuous integration practices to maintain the project's stability.<br/>
 > 5. **Collaboration Skills:** Potential contributors should exhibit strong communication and teamwork skills, as collaboration is key to successful open-source projects.<br/>
 <br/>
+
 b) Issue reporting:<br/>
+<br/>
 > 1. Be Clear and Specific<br/>
 > Title: Give a clear and descriptive title to your issue.<br/>
 > Description: Provide a detailed description of the problem. Explain what you were trying to do, what you expected to happen, and what actually happened.<br/>
