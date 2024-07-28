@@ -2,22 +2,23 @@
 **HTML:** <br/>
 ---<br/>
 Here’s a brief explanation of `<!DOCTYPE html>`:<br/>
+
 **Document Type Declaration:** It tells the browser that the document is written in HTML5, the latest version of HTML.<br/>
 **Standards Mode:** It ensures that the document is rendered using the web standards for HTML and CSS. This prevents the browser from reverting to "quirks mode," which attempts to render the page in a way that is compatible with older browsers but can lead to inconsistent behavior.
 
 Here’s a brief explanation of `<title>Countdown Timer</title>`:<br/>
+
 **`<title>`**: This is the opening tag for the title element.<br/>
 **`Countdown Timer`:** This is the text that will appear in the browser's title bar or tab.<br/>
 **`</title>`:** This is the closing tag for the title element.<br/>
-
- 
 
 Here's a brief explanation of **`<!-- Basic tags for character encoding, viewport settings, and title -->`**:<br/>
 
 The comment <!-- Basic tags for character encoding, viewport settings, and title --> in an HTML document is used to indicate that the following section of the code includes essential meta tags for setting character encoding, viewport settings, and the page title. This comment is a way to organize and explain the purpose of the code for anyone reading or maintaining it.
 
 Here's a brief explanation of **`<meta charset="UTF-8">`**:<br/>
-Here's what each part of the tag means:<br/>
+
+- Here's what each part of the tag means:<br/>
 
 **`<meta>`**: This is the HTML tag used to provide metadata about the HTML document.<br/>
 **`charset="UTF-8"`**: The charset attribute specifies the character encoding. UTF-8 is a common encoding that includes almost all characters and symbols from all human languages.<br/>
@@ -65,6 +66,7 @@ Key Points:<br/>
 **Base URL:** Defines a base URL for relative URLs within the document.<br/>
 
 Here's a brief explanation of `<!-- SEO tags for description, keywords, and author -->`:<br/>
+
 The line **`<!-- SEO tags for description, keywords, and author -->`** is an HTML comment. Comments in HTML are used to leave notes or explanations within the code that will not be displayed on the web page.
 
 Here's a brief explanation of `<meta name="description" content="clock for time, Timer. Basic timer."/>`:<br/>
