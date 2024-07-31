@@ -46,4 +46,4 @@ Link: https://github.com/abel8260/minute_timer/wiki/License
 
 9. Contact Information
 Support: Information on how to get help or ask questions, including contact details or links to discussion forums.
-Link: 
+Link: https://github.com/abel8260/minute_timer/discussions
