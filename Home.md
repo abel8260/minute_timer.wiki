@@ -34,5 +34,4 @@ Link: https://github.com/abel8260/minute_timer/wiki/Contribution-Guidelines
 6. **FAQ**<br/>
 Common Issues: Solutions to common problems users might encounter.<br/>
 Tips and Tricks: Additional tips for using and customizing the timer.<br/>
-Respectively:<br/>
 Link: https://github.com/abel8260/minute_timer/wiki/FAQ(frequently-asked-question)<br/>
