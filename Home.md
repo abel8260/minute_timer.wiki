@@ -31,7 +31,7 @@ How to Contribute: Guidelines for contributing to the project, including code st
 Issue Reporting: Instructions on how to report bugs or suggest features.<br/>
 Link: https://github.com/abel8260/minute_timer/wiki/Contribution-Guidelines
 
-6.**FAQ**<br/>
+6. **FAQ**<br/>
 Common Issues: Solutions to common problems users might encounter.
 Tips and Tricks: Additional tips for using and customizing the timer.
 Respectively:
