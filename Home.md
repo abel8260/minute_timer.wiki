@@ -35,3 +35,7 @@ Link: https://github.com/abel8260/minute_timer/wiki/Contribution-Guidelines
 Common Issues: Solutions to common problems users might encounter.<br/>
 Tips and Tricks: Additional tips for using and customizing the timer.<br/>
 Link: https://github.com/abel8260/minute_timer/wiki/FAQ(frequently-asked-question)<br/>
+
+7. Changelog
+Version History: A log of changes made in each version, helping users keep track of updates and improvements.
+Link: https://github.com/abel8260/minute_timer/wiki/Changelog
