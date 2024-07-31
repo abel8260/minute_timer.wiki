@@ -49,5 +49,5 @@ Support: Information on how to get help or ask questions, including contact deta
 Link: https://github.com/abel8260/minute_timer/discussions
 
 10. **External Resources**<br/>
-References: Links to relevant external resources, such as tutorials, documentation for technologies used, and related projects.
+References: Links to relevant external resources, such as tutorials, documentation for technologies used, and related projects.<br/>
 Link: https://github.com/abel8260/minute_timer/wiki/External-Resources
