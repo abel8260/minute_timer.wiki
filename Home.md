@@ -43,3 +43,7 @@ Link: https://github.com/abel8260/minute_timer/wiki/Changelog
 8. **License**<br/>
 Licensing Information: Details about the project's license, explaining what users can and cannot do with the code.
 Link: https://github.com/abel8260/minute_timer/wiki/License
+
+9. Contact Information
+Support: Information on how to get help or ask questions, including contact details or links to discussion forums.
+Link: 
